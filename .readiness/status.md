@@ -10,7 +10,7 @@ Audited revision: `02a837c` (`main`, 2026-11-02). Last verified: 2026-12-09. Not
 | 2 | [product](nodes/product.md) | GAP | UNASSIGNED | No MVP cut, non-goals, activation event or analytics | 2026-12-09 |
 | 3 | [service-design](nodes/service-design.md) | BLOCKED | UNASSIGNED | No browser sign-in in strict modes; no support, email or push path | 2026-12-09 |
 | 4 | [solution](nodes/solution.md) | AT-RISK | foundation lane | Commerce, providers, assistant, jobs and ingress have no deployed entrypoint; brain fabricates `stub_` hashes on failure | 2026-12-09 |
-| 5 | [engineering](nodes/engineering.md) | AT-RISK | foundation lane | See node file (gate run of 2026-12-09) | 2026-12-09 |
+| 5 | [engineering](nodes/engineering.md) | AT-RISK | foundation lane | Gates green (pytest 2233 passed, 17 xfailed) but verify code no member can reach; root `pnpm lint` and the cube test fail outside CI | 2026-12-09 |
 | 6 | [privacy](nodes/privacy.md) | BLOCKED | foundation lane | Account erasure returns 503; 24 h media purge job is not deployed | 2026-12-09 |
 | 7 | [risk](nodes/risk.md) | AT-RISK | foundation lane | No runtime kill switch; model budget ledger is in memory; `development` mode mints any identity | 2026-12-09 |
 | 8 | [compliance](nodes/compliance.md) | GAP | UNASSIGNED | No terms, privacy notice, licence, DPIA or subprocessor list; region rules engine is dead code | 2026-12-09 |
