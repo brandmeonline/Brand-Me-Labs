@@ -143,6 +143,8 @@ Dockerfiles that `ci-cd.yml` builds.
 - `docs/build/`: the live program record (status logs, evidence, runbooks, security, orchestration);
   `docs/build/implementation-status.md` is the roll-up the design package asks for.
 - `docs/audits/2026-11-01/`: the two dated audit packs (`codex-01`, `claude-opus-02`) and their reconciliation.
+- `.readiness/`: the 14-node launch-readiness scorecard (`status.md`), its decision log and one scoped file per
+  node (added 2026-12-09). It points at this file and `docs/build/` for code truth; load one node file per task.
 - `docs/archive/`: superseded documents in dated sets, each listed with the document that replaced it.
   The v6/v7/v8/v9 labels, the 85–95% readiness figures, PostgreSQL/Celery/Neo4j, service ports
   8100–8103 and gateway port 3000 that appear there describe earlier platforms, not this tree.
