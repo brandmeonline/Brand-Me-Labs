@@ -19,7 +19,7 @@ Revision `02a837c`, verified 2026-12-09. Prior work: `docs/audits/2026-11-01/` (
 ## CLAUDE.md drift at `02a837c`
 1. Frontend row says the live journeys include "wardrobe intake"; the test POSTs to the API and never drives `/add` (`brandme-frontend/lib/testing/verify-live-domains.mjs:70`).
 2. Console row says the gateway does not mount `/ops/*`; it does (`brandme-gateway/src/routes/v1/social.ts:179`), and the missing mount is now in the domain service.
-3. "What runs end-to-end today" still labels the gateway "broken — see below" with no matching section.
+3. The "What runs end-to-end today" diagram labels the gateway "broken — see below" (`CLAUDE.md:76`), while "Known broken imports" says none and the service table calls it REAL.
 
 ## Next 3
 1. Fix the three drifted rows in `CLAUDE.md` in their own PR, with file:line.
