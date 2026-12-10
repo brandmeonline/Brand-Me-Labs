@@ -20,8 +20,11 @@ overrides:
   qs@6: 6.16.1
   follow-redirects@1: 1.16.2
   gcp-metadata@8>gaxios: 7.1.4
+  '@effect/platform': 0.97.1
+  cross-spawn@7: 7.1.2
+  websocket-driver@0.7: 0.8.3
 
-packageExtensionsChecksum: sha256-+R7bbZjd8XIpRTpHUJnxzEAhI+4Wu6FuHU+T556mP1Q=
+packageExtensionsChecksum: sha256-kPlPNzdVGOkWMo4S3ir3CTrcr3TxQljbTWzGkRY4KT4=
 
 importers:
 
@@ -76,7 +79,7 @@ importers:
         version: 2.2.4
       '@midnight-ntwrk/wallet-sdk':
         specifier: 1.2.0
-        version: 1.2.0(@midnight-ntwrk/ledger-v8@8.1.2)(ws@8.22.0)
+        version: 1.2.0(@midnight-ntwrk/ledger-v8@8.1.2)(ws@8.23.0)
       '@noble/ciphers':
         specifier: 2.2.0
         version: 2.2.0
@@ -105,8 +108,8 @@ importers:
         specifier: 7.8.2
         version: 7.8.2
       ws:
-        specifier: 8.22.0
-        version: 8.22.0
+        specifier: 8.23.0
+        version: 8.23.0
       zod:
         specifier: 4.6.7
         version: 4.6.7
@@ -199,11 +202,11 @@ importers:
         specifier: ^0.309.0
         version: 0.309.0(@types/react@18.3.31)(react@18.3.1)
       next:
-        specifier: 15.5.28
-        version: 15.5.28(@opentelemetry/api@1.9.1)(@playwright/test@1.56.1)(@types/node@20.19.43)(@types/react-dom@18.3.7(@types/react@18.3.31))(@types/react@18.3.31)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+        specifier: 15.5.29
+        version: 15.5.29(@opentelemetry/api@1.9.1)(@playwright/test@1.56.1)(@types/node@20.19.43)(@types/react-dom@18.3.7(@types/react@18.3.31))(@types/react@18.3.31)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       next-auth:
         specifier: ^4.24.5
-        version: 4.24.15(next@15.5.28(@opentelemetry/api@1.9.1)(@playwright/test@1.56.1)(@types/node@20.19.43)(@types/react-dom@18.3.7(@types/react@18.3.31))(@types/react@18.3.31)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+        version: 4.24.15(next@15.5.29(@opentelemetry/api@1.9.1)(@playwright/test@1.56.1)(@types/node@20.19.43)(@types/react-dom@18.3.7(@types/react@18.3.31))(@types/react@18.3.31)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       react:
         specifier: 18.3.1
         version: 18.3.1
@@ -236,8 +239,8 @@ importers:
         specifier: ^8.56.0
         version: 8.57.1
       eslint-config-next:
-        specifier: 15.5.28
-        version: 15.5.28(eslint@8.57.1)(typescript@5.9.3)
+        specifier: 15.5.29
+        version: 15.5.29(eslint@8.57.1)(typescript@5.9.3)
       postcss:
         specifier: 8.5.23
         version: 8.5.23
@@ -290,8 +293,8 @@ importers:
         specifier: 12.23.24
         version: 12.23.24(@types/react@19.1.16)(react-dom@19.1.1(react@19.1.1))(react@19.1.1)
       next:
-        specifier: 15.5.28
-        version: 15.5.28(@opentelemetry/api@1.9.1)(@playwright/test@1.56.1)(@types/node@20.19.43)(@types/react-dom@19.1.9(@types/react@19.1.16))(@types/react@19.1.16)(react-dom@19.1.1(react@19.1.1))(react@19.1.1)
+        specifier: 15.5.29
+        version: 15.5.29(@opentelemetry/api@1.9.1)(@playwright/test@1.56.1)(@types/node@20.19.43)(@types/react-dom@19.1.9(@types/react@19.1.16))(@types/react@19.1.16)(react-dom@19.1.1(react@19.1.1))(react@19.1.1)
       react:
         specifier: 19.1.1
         version: 19.1.1
@@ -336,8 +339,8 @@ importers:
         specifier: ^8.56.0
         version: 8.57.1
       eslint-config-next:
-        specifier: 15.5.28
-        version: 15.5.28(eslint@8.57.1)(typescript@5.9.3)
+        specifier: 15.5.29
+        version: 15.5.29(eslint@8.57.1)(typescript@5.9.3)
       jsdom:
         specifier: 26.1.0
         version: 26.1.0
@@ -722,15 +725,10 @@ packages:
   '@dimforge/rapier3d-compat@0.12.0':
     resolution: {integrity: sha512-uekIGetywIgopfD97oDL5PfeezkFpNhwlzlaEYNOA0N6ghdsOvh/HYjSMek5Q2O1PYvRSDFcqFVJl4r4ZBwOow==}
 
-  '@effect/platform@0.95.0':
-    resolution: {integrity: sha512-WDlRiWRSWlmhCPq09bvAofK0qr5vM4yNklXjoJdZHmugKRRTpN/Okn3ODnjgM/Kb/4hjMrRyrsUeH/Brieq7KA==}
+  '@effect/platform@0.97.1':
+    resolution: {integrity: sha512-IevWxwmrxCdeXxbXDx/hiOstHtERRigd1nhZSuHgiFEl7NkBmS/5GVWsRacq4NfJN2uCXqggETKNwij15VEpew==}
     peerDependencies:
-      effect: ^3.20.0
-
-  '@effect/platform@0.96.3':
-    resolution: {integrity: sha512-LzvIj4HYE++TcTv/cVTCI/GRvQTV0ymwRmgjZMzNB5dU4OS05pTN36RKN0npiOm5orLJgw4yjIv1dNZoYGh/vg==}
-    peerDependencies:
-      effect: ^3.21.5
+      effect: ^3.22.1
 
   '@emnapi/core@1.10.0':
     resolution: {integrity: sha512-yq6OkJ4p82CAfPl0u9mQebQHKPJkY7WrIuk205cTYnYe+k2Z8YBh11FrbRG/H6ihirqcacOgl2BIO8oyMQLeXw==}
@@ -1775,60 +1773,60 @@ packages:
       '@emnapi/core': ^1.7.1 || ^2.0.0-alpha.4
       '@emnapi/runtime': ^1.7.1 || ^2.0.0-alpha.4
 
-  '@next/env@15.5.28':
-    resolution: {integrity: sha512-xxW5EBI8fMPuVTPBW7LL980IRbuDXlbkUAwp9DDhtb4Lnich3nJ13uYpvrX4VE74hWPf6AvHHAMmGCidcHjbfg==}
+  '@next/env@15.5.29':
+    resolution: {integrity: sha512-9SrTiTsgORa+KfhlXXAGC1eSs847E+d2MQTPUX+n7R5XA8g/B6ZitfL6GoYHNMLwG3Hzs1wjDH0/ME5WrGMqBQ==}
 
-  '@next/eslint-plugin-next@15.5.28':
-    resolution: {integrity: sha512-EsR/G+skBFfu8Z35P6V/yuu4IV8zkZXIssGOgIRD0ZXqB4CTEuEHQC1ySOQi31u4xjmgHVAdG1RT3QAasRmcZA==}
+  '@next/eslint-plugin-next@15.5.29':
+    resolution: {integrity: sha512-d3dH0WVbXr+W/3f/TMU6fl7vHJBuok7ugMCDPfRnHhCLl8ppAtFbfXgVHpnLrUirHN4vE5GkTMnId3Fmxv9UCQ==}
 
-  '@next/swc-darwin-arm64@15.5.28':
-    resolution: {integrity: sha512-dPoQYXcfSIqx5o+TOXVXO7kONK5qbtNRDeiTfII0bT3puGIT6VF5e0QwmxNZfEZ5Zety5f3m9P/p4xqwfiLlPg==}
+  '@next/swc-darwin-arm64@15.5.29':
+    resolution: {integrity: sha512-vozRDuM23T0faRR0O3oN1eRqjEqUue4Eljhkb9f7urQgzmyzve7j3atzTv3Z1AnjQ9IeVY0X3aS1/an56TOiTg==}
     engines: {node: '>= 10'}
     cpu: [arm64]
     os: [darwin]
 
-  '@next/swc-darwin-x64@15.5.28':
-    resolution: {integrity: sha512-RgCJ7buBivTH+6sddqaVm+/v8kwMHlFkobvdt3DfETutws5HrxnToMIWSN9X3MZ3aAi7BbKrGZZWUDQLEycXqw==}
+  '@next/swc-darwin-x64@15.5.29':
+    resolution: {integrity: sha512-FzrcEzMZVcp/SqFXCW5SXyPil10bB9l5wpTBapEs9ZMqke3W+hyC5mNAdAa1divn+4SZ7LD5BtK67XvK7SucWQ==}
     engines: {node: '>= 10'}
     cpu: [x64]
     os: [darwin]
 
-  '@next/swc-linux-arm64-gnu@15.5.28':
-    resolution: {integrity: sha512-OHXQe13olE59aKe++zHavGcJPh5SLHXi6Anret3BBeq1+qhSuOJDNAli/EDDfxs6UTqA4Qddo4uyYry2slyjiQ==}
+  '@next/swc-linux-arm64-gnu@15.5.29':
+    resolution: {integrity: sha512-FWbWE5P313Yy5062vgY9UspNz/t6Ve/s35X9v6YU7ilsbhqKGabPBPIWcMEPhyomeRdwfv19NAITkU2FFIhGwA==}
     engines: {node: '>= 10'}
     cpu: [arm64]
     os: [linux]
     libc: [glibc]
 
-  '@next/swc-linux-arm64-musl@15.5.28':
-    resolution: {integrity: sha512-nTB7bB6vfn4ezCJNYP43ukt2o8L3+WxKF/sTcTxepdXsJh3SM9RhlU7wrZYbH7L4HO5M87dqDTwm8587vAkCiw==}
+  '@next/swc-linux-arm64-musl@15.5.29':
+    resolution: {integrity: sha512-xjTHrVisb9GeDSNFOwJI+4UJrKdwlpjz95q8sEvQh46yUp3+JikNcf26pode/HlHktSdJwcHx3iVMCjfPcnU+A==}
     engines: {node: '>= 10'}
     cpu: [arm64]
     os: [linux]
     libc: [musl]
 
-  '@next/swc-linux-x64-gnu@15.5.28':
-    resolution: {integrity: sha512-WXCfVI32rW3xCusoUX1RpZKtyChWU2Zwe27JUDmM3KrXwcDNc9vV4zEq0GKFAURnuQ/Ouo/XqPvB0yh445XZCg==}
+  '@next/swc-linux-x64-gnu@15.5.29':
+    resolution: {integrity: sha512-5WqW7kHscT02wyF8TlbYv9+zx3KhnQeZwk+FkTCr1r7TuvMrqqOZ3RDkdDKl3O0M0Er3VuQEzoEIrj8VX5fjaw==}
     engines: {node: '>= 10'}
     cpu: [x64]
     os: [linux]
     libc: [glibc]
 
-  '@next/swc-linux-x64-musl@15.5.28':
-    resolution: {integrity: sha512-Miq+NDb/HWsXuxseYxMM6fuEOQXgTziarkKIRpVKCn8W69cEfhQaQr+90pO+u4q2CbJR2wzXmUuCFyZaJs/Nng==}
+  '@next/swc-linux-x64-musl@15.5.29':
+    resolution: {integrity: sha512-I0QJ1Be9vtdq5FABhNcSbkELllA91WnhG+m4BjJHCn1bXAIL8AuDABIKIJ7Bz84T/sIkZP6TvOEWJcKckrX3yQ==}
     engines: {node: '>= 10'}
     cpu: [x64]
     os: [linux]
     libc: [musl]
 
-  '@next/swc-win32-arm64-msvc@15.5.28':
-    resolution: {integrity: sha512-5LR79lemgDlgxvG7MQJ+zHCkVcrUoQuO7CiIvq3I58vNW4goSOE2b+19Z6FujRWMouvni4gvudYFuFuNxolGWA==}
+  '@next/swc-win32-arm64-msvc@15.5.29':
+    resolution: {integrity: sha512-q4fQFWtR7nH7ZDhU8RIvwNW0S/nHImaZkoOSw7rOXFgoP51HTesm8/8P/w3ACjc9GxqytXj0LZZesykK3arFBw==}
     engines: {node: '>= 10'}
     cpu: [arm64]
     os: [win32]
 
-  '@next/swc-win32-x64-msvc@15.5.28':
-    resolution: {integrity: sha512-GNipvXUYROSTf4PXEyH95FrWImIB5zdaK6uEOg0RP1/X2drnvoMwiBkJ0VWdzX7w3iiBm3y5g2TxkKDGVTOQcg==}
+  '@next/swc-win32-x64-msvc@15.5.29':
+    resolution: {integrity: sha512-putWQ+CTEJunAPIPDPfb06Kc4emhYpdM5FoCDHSkC/ym7Dy2xOBMPgBjBbRkw2Hp5/550ACYxCmUtV4k4ui3Iw==}
     engines: {node: '>= 10'}
     cpu: [x64]
     os: [win32]
@@ -3616,8 +3614,8 @@ packages:
   cross-fetch@4.1.0:
     resolution: {integrity: sha512-uKm5PU+MHTootlWEY+mZ4vvXoCn4fLQxT9dSc1sXVMSFkINTJVN8cAQROpwcKm8bJ/c7rgZVIBWzH5T78sNZZw==}
 
-  cross-spawn@7.0.6:
-    resolution: {integrity: sha512-uV2QOWP2nWzsy2aMp8aRibhi9dlzF5Hgh5SHaB9OiTGEyDTiJJyx0uy51QXdyWbtAHNua4XJzUKca3OzKUd3vA==}
+  cross-spawn@7.1.2:
+    resolution: {integrity: sha512-8BPK2r+sKWC8sDinRwLwrFMq2lXTBBwzYYEB9LiCznfMurOi4FOvQflq3XOLGG+HPdMSVpe+k/s96+AtDEOgPg==}
     engines: {node: '>= 8'}
 
   cssesc@3.0.0:
@@ -3866,8 +3864,8 @@ packages:
     resolution: {integrity: sha512-TtpcNJ3XAzx3Gq8sWRzJaVajRs0uVxA2YAkdb1jm2YkPz4G6egUFAyA3n5vtEIZefPk5Wa4UXbKuS5fKkJWdgA==}
     engines: {node: '>=10'}
 
-  eslint-config-next@15.5.28:
-    resolution: {integrity: sha512-FQkDceHNJVfMa2rKbBQKyVILq7nG/zd2TxKsjecJAIv/dOcqaZynK5shwQCt6qrZFFae/EukOFggSP0jtNSLAA==}
+  eslint-config-next@15.5.29:
+    resolution: {integrity: sha512-44lyVuWyyuYgLeuJvuHSMcvHsfC/JLae6C2xCdi6neWAxk94vKm5qGBFmTrGQavQ2JIL2Jrll16incpNlKOJbQ==}
     peerDependencies:
       eslint: ^7.23.0 || ^8.0.0 || ^9.0.0
       typescript: '>=3.3.1'
@@ -5034,8 +5032,8 @@ packages:
       nodemailer:
         optional: true
 
-  next@15.5.28:
-    resolution: {integrity: sha512-JjhLBBY1PNnuwPtcZ7t8yxVeJVYvD2Jyp633J+gRCNbzSt7N0E+xqCf6uQiff3+3qmUkwcF/ksfSsK1xsZ76Tw==}
+  next@15.5.29:
+    resolution: {integrity: sha512-93AMszTCdi9Az7fD5VzcWy46SHCdQF45+i53K0LpDc4dDXCwB9P1SxP1wBYZKW6dF3HJnz41jyEni1vmgCluiw==}
     engines: {node: ^18.18.0 || ^19.8.0 || >= 20.0.0}
     hasBin: true
     peerDependencies:
@@ -6360,13 +6358,13 @@ packages:
     resolution: {integrity: sha512-VwddBukDzu71offAQR975unBIGqfKZpM+8ZX6ySk8nYhVoo5CYaZyzt3YBvYtRtO+aoGlqxPg/B87NGVZ/fu6g==}
     engines: {node: '>=12'}
 
-  websocket-driver@0.7.5:
-    resolution: {integrity: sha512-ZL2+3c7kMBdIRCMz6l8jQMHyGVxj+UL+xVk74Ombiciboca8rHa15L86B19E5oh1pL9Ii/uj54gtsIrZGMo6zA==}
-    engines: {node: '>=0.8.0'}
+  websocket-driver@0.8.3:
+    resolution: {integrity: sha512-p8+UX0d2H+gKfbaHOhr201sNQ/+vmkCULSGqRJp5pOxzOG8KKGnbuzqDuhoPqnKNC/vgM1c0COdMKSTjasDNpA==}
+    engines: {node: '>=0.10.0'}
 
-  websocket-extensions@0.1.4:
-    resolution: {integrity: sha512-OqedPIGOfsDlo31UNwYbCFMSaO9m9G/0faIHj5/dZFDMFqPTcx6UwqyOy3COEaEOg/9VsGIpdqn62W5KhoKSpg==}
-    engines: {node: '>=0.8.0'}
+  websocket-extensions@0.3.0:
+    resolution: {integrity: sha512-BPYQfFy0QTIibncavBZWTnHn1SpJzq1f+2u6qPN6SnoaTwKNV5U/PKhgddcmGdPZuPnXXw41AYi0u8BqOkbEbA==}
+    engines: {node: '>=0.10.0'}
 
   whatwg-encoding@3.1.1:
     resolution: {integrity: sha512-6qN4hJdMwfYBtE3YBTTHhoeuUrDBPZmbQaxWAqSALV/MeEnR5z1xd8UKud2RAkFoPkmB+hli1TZSnyi84xz1vQ==}
@@ -6425,8 +6423,8 @@ packages:
   wrappy@1.0.2:
     resolution: {integrity: sha512-l4Sp/DRseor9wL6EvV2+TuQn63dMkPjZ/sp9XkghTEbV9KlPS1xUsZ3u7/IQO4wxtcFB4bgpQPRcR3QCvezPcQ==}
 
-  ws@8.22.0:
-    resolution: {integrity: sha512-Ydggc987+RO0AnWtZ/7Wq9FtNvcrL1b/RO0ud9mWjUPgDrsAAwQSF51sm2hm1XofbU/4jkpGEsLFsZZxU+1DOg==}
+  ws@8.23.0:
+    resolution: {integrity: sha512-wCkmX8QMOrKjgO8HW2WyDbTSGeqkocxgDzS9iR79rEAexty6/2qzilx3Ag8Tqf9ykop3irLKle0MtVn5qjVnoQ==}
     engines: {node: '>=10.0.0'}
     peerDependencies:
       bufferutil: ^4.0.1
@@ -6523,7 +6521,7 @@ snapshots:
       '@jridgewell/gen-mapping': 0.3.13
       '@jridgewell/trace-mapping': 0.3.31
 
-  '@apollo/client@4.3.3(graphql-ws@6.3.0(graphql@16.14.2)(ws@8.22.0))(graphql@16.14.2)(react-dom@19.1.1(react@19.1.1))(react@19.1.1)(rxjs@7.8.2)':
+  '@apollo/client@4.3.3(graphql-ws@6.3.0(graphql@16.14.2)(ws@8.23.0))(graphql@16.14.2)(react-dom@19.1.1(react@19.1.1))(react@19.1.1)(rxjs@7.8.2)':
     dependencies:
       '@graphql-typed-document-node/core': 3.2.0(graphql@16.14.2)
       '@wry/caches': 1.0.1
@@ -6535,7 +6533,7 @@ snapshots:
       rxjs: 7.8.2
       tslib: 2.8.1
     optionalDependencies:
-      graphql-ws: 6.3.0(graphql@16.14.2)(ws@8.22.0)
+      graphql-ws: 6.3.0(graphql@16.14.2)(ws@8.23.0)
       react: 19.1.1
       react-dom: 19.1.1(react@19.1.1)
 
@@ -6697,14 +6695,7 @@ snapshots:
 
   '@dimforge/rapier3d-compat@0.12.0': {}
 
-  '@effect/platform@0.95.0(effect@3.22.2)':
-    dependencies:
-      effect: 3.22.2
-      find-my-way-ts: 0.1.6
-      msgpackr: 1.12.1
-      multipasta: 0.2.8
-
-  '@effect/platform@0.96.3(effect@3.22.2)':
+  '@effect/platform@0.97.1(effect@3.22.2)':
     dependencies:
       effect: 3.22.2
       find-my-way-ts: 0.1.6
@@ -7516,7 +7507,7 @@ snapshots:
 
   '@midnight-ntwrk/compact-js@2.5.1':
     dependencies:
-      '@effect/platform': 0.95.0(effect@3.22.2)
+      '@effect/platform': 0.97.1(effect@3.22.2)
       '@midnight-ntwrk/compact-runtime': 0.16.0
       '@midnight-ntwrk/ledger-v8': 8.1.2
       '@midnight-ntwrk/platform-js': 2.2.4
@@ -7558,7 +7549,7 @@ snapshots:
 
   '@midnight-ntwrk/midnight-js-indexer-public-data-provider@4.1.1(react-dom@19.1.1(react@19.1.1))(react@19.1.1)':
     dependencies:
-      '@apollo/client': 4.3.3(graphql-ws@6.3.0(graphql@16.14.2)(ws@8.22.0))(graphql@16.14.2)(react-dom@19.1.1(react@19.1.1))(react@19.1.1)(rxjs@7.8.2)
+      '@apollo/client': 4.3.3(graphql-ws@6.3.0(graphql@16.14.2)(ws@8.23.0))(graphql@16.14.2)(react-dom@19.1.1(react@19.1.1))(react@19.1.1)(rxjs@7.8.2)
       '@graphql-typed-document-node/core': 3.2.0(graphql@16.14.2)
       '@midnight-ntwrk/midnight-js-network-id': 4.1.1
       '@midnight-ntwrk/midnight-js-protocol': 4.1.1
@@ -7567,10 +7558,10 @@ snapshots:
       buffer: 6.0.3
       cross-fetch: 4.1.0
       graphql: 16.14.2
-      graphql-ws: 6.3.0(graphql@16.14.2)(ws@8.22.0)
-      isomorphic-ws: 5.0.0(ws@8.22.0)
+      graphql-ws: 6.3.0(graphql@16.14.2)(ws@8.23.0)
+      isomorphic-ws: 5.0.0(ws@8.23.0)
       rxjs: 7.8.2
-      ws: 8.22.0
+      ws: 8.23.0
     transitivePeerDependencies:
       - '@fastify/websocket'
       - bufferutil
@@ -7625,7 +7616,7 @@ snapshots:
 
   '@midnight-ntwrk/platform-js@2.2.4':
     dependencies:
-      '@effect/platform': 0.95.0(effect@3.22.2)
+      '@effect/platform': 0.97.1(effect@3.22.2)
       effect: 3.22.2
       tslib: 2.8.1
 
@@ -7642,7 +7633,7 @@ snapshots:
       '@midnight-ntwrk/midnight-js-protocol': 4.1.1
       '@midnight-ntwrk/midnight-js-types': 4.1.1
       '@midnight-ntwrk/midnight-js-utils': 4.1.1
-      '@midnight-ntwrk/wallet-sdk': 1.1.0(ws@8.22.0)
+      '@midnight-ntwrk/wallet-sdk': 1.1.0(ws@8.23.0)
       '@midnight-ntwrk/wallet-sdk-prover-client': 1.2.2
       '@midnight-ntwrk/zkir-v2': 2.1.0
       '@scure/bip39': 2.4.0
@@ -7653,7 +7644,7 @@ snapshots:
       pino-pretty: 13.2.0
       rxjs: 7.8.2
       testcontainers: 12.2.0
-      ws: 8.22.0
+      ws: 8.23.0
     transitivePeerDependencies:
       - '@fastify/websocket'
       - bare-abort-controller
@@ -7679,11 +7670,11 @@ snapshots:
       '@scure/base': 2.4.0
       '@subsquid/scale-codec': 4.0.1
 
-  '@midnight-ntwrk/wallet-sdk-capabilities@3.3.1(ws@8.22.0)':
+  '@midnight-ntwrk/wallet-sdk-capabilities@3.3.1(ws@8.23.0)':
     dependencies:
       '@midnight-ntwrk/ledger-v8': 8.1.2
       '@midnight-ntwrk/wallet-sdk-abstractions': 2.1.0
-      '@midnight-ntwrk/wallet-sdk-indexer-client': 1.2.3(ws@8.22.0)
+      '@midnight-ntwrk/wallet-sdk-indexer-client': 1.2.3(ws@8.23.0)
       '@midnight-ntwrk/wallet-sdk-node-client': 1.1.3(@midnight-ntwrk/ledger-v8@8.1.2)(@midnight-ntwrk/wallet-sdk-prover-client@1.2.3)
       '@midnight-ntwrk/wallet-sdk-prover-client': 1.2.3
       '@midnight-ntwrk/wallet-sdk-utilities': 1.2.1
@@ -7698,13 +7689,13 @@ snapshots:
       - utf-8-validate
       - ws
 
-  '@midnight-ntwrk/wallet-sdk-dust-wallet@4.1.0(ws@8.22.0)':
+  '@midnight-ntwrk/wallet-sdk-dust-wallet@4.1.0(ws@8.23.0)':
     dependencies:
       '@midnight-ntwrk/ledger-v8': 8.1.2
       '@midnight-ntwrk/wallet-sdk-abstractions': 2.1.0
       '@midnight-ntwrk/wallet-sdk-address-format': 3.1.2
-      '@midnight-ntwrk/wallet-sdk-capabilities': 3.3.1(ws@8.22.0)
-      '@midnight-ntwrk/wallet-sdk-indexer-client': 1.2.2(ws@8.22.0)
+      '@midnight-ntwrk/wallet-sdk-capabilities': 3.3.1(ws@8.23.0)
+      '@midnight-ntwrk/wallet-sdk-indexer-client': 1.2.2(ws@8.23.0)
       '@midnight-ntwrk/wallet-sdk-runtime': 1.0.4
       '@midnight-ntwrk/wallet-sdk-utilities': 1.2.1
       effect: 3.22.2
@@ -7717,13 +7708,13 @@ snapshots:
       - utf-8-validate
       - ws
 
-  '@midnight-ntwrk/wallet-sdk-dust-wallet@4.2.0(ws@8.22.0)':
+  '@midnight-ntwrk/wallet-sdk-dust-wallet@4.2.0(ws@8.23.0)':
     dependencies:
       '@midnight-ntwrk/ledger-v8': 8.1.2
       '@midnight-ntwrk/wallet-sdk-abstractions': 2.1.0
       '@midnight-ntwrk/wallet-sdk-address-format': 3.1.2
-      '@midnight-ntwrk/wallet-sdk-capabilities': 3.3.1(ws@8.22.0)
-      '@midnight-ntwrk/wallet-sdk-indexer-client': 1.2.3(ws@8.22.0)
+      '@midnight-ntwrk/wallet-sdk-capabilities': 3.3.1(ws@8.23.0)
+      '@midnight-ntwrk/wallet-sdk-indexer-client': 1.2.3(ws@8.23.0)
       '@midnight-ntwrk/wallet-sdk-runtime': 1.0.5
       '@midnight-ntwrk/wallet-sdk-utilities': 1.2.1
       effect: 3.22.2
@@ -7736,16 +7727,16 @@ snapshots:
       - utf-8-validate
       - ws
 
-  '@midnight-ntwrk/wallet-sdk-facade@4.0.1(ws@8.22.0)':
+  '@midnight-ntwrk/wallet-sdk-facade@4.0.1(ws@8.23.0)':
     dependencies:
       '@midnight-ntwrk/ledger-v8': 8.1.2
       '@midnight-ntwrk/wallet-sdk-abstractions': 2.1.0
       '@midnight-ntwrk/wallet-sdk-address-format': 3.1.2
-      '@midnight-ntwrk/wallet-sdk-capabilities': 3.3.1(ws@8.22.0)
-      '@midnight-ntwrk/wallet-sdk-dust-wallet': 4.1.0(ws@8.22.0)
-      '@midnight-ntwrk/wallet-sdk-indexer-client': 1.2.2(ws@8.22.0)
-      '@midnight-ntwrk/wallet-sdk-shielded': 3.0.1(ws@8.22.0)
-      '@midnight-ntwrk/wallet-sdk-unshielded-wallet': 3.1.0(ws@8.22.0)
+      '@midnight-ntwrk/wallet-sdk-capabilities': 3.3.1(ws@8.23.0)
+      '@midnight-ntwrk/wallet-sdk-dust-wallet': 4.1.0(ws@8.23.0)
+      '@midnight-ntwrk/wallet-sdk-indexer-client': 1.2.2(ws@8.23.0)
+      '@midnight-ntwrk/wallet-sdk-shielded': 3.0.1(ws@8.23.0)
+      '@midnight-ntwrk/wallet-sdk-unshielded-wallet': 3.1.0(ws@8.23.0)
       rxjs: 7.8.2
     transitivePeerDependencies:
       - '@fastify/websocket'
@@ -7755,16 +7746,16 @@ snapshots:
       - utf-8-validate
       - ws
 
-  '@midnight-ntwrk/wallet-sdk-facade@4.1.0(ws@8.22.0)':
+  '@midnight-ntwrk/wallet-sdk-facade@4.1.0(ws@8.23.0)':
     dependencies:
       '@midnight-ntwrk/ledger-v8': 8.1.2
       '@midnight-ntwrk/wallet-sdk-abstractions': 2.1.0
       '@midnight-ntwrk/wallet-sdk-address-format': 3.1.2
-      '@midnight-ntwrk/wallet-sdk-capabilities': 3.3.1(ws@8.22.0)
-      '@midnight-ntwrk/wallet-sdk-dust-wallet': 4.2.0(ws@8.22.0)
-      '@midnight-ntwrk/wallet-sdk-indexer-client': 1.2.3(ws@8.22.0)
-      '@midnight-ntwrk/wallet-sdk-shielded': 3.0.2(ws@8.22.0)
-      '@midnight-ntwrk/wallet-sdk-unshielded-wallet': 3.1.0(ws@8.22.0)
+      '@midnight-ntwrk/wallet-sdk-capabilities': 3.3.1(ws@8.23.0)
+      '@midnight-ntwrk/wallet-sdk-dust-wallet': 4.2.0(ws@8.23.0)
+      '@midnight-ntwrk/wallet-sdk-indexer-client': 1.2.3(ws@8.23.0)
+      '@midnight-ntwrk/wallet-sdk-shielded': 3.0.2(ws@8.23.0)
+      '@midnight-ntwrk/wallet-sdk-unshielded-wallet': 3.1.0(ws@8.23.0)
       rxjs: 7.8.2
     transitivePeerDependencies:
       - '@fastify/websocket'
@@ -7784,27 +7775,27 @@ snapshots:
       '@scure/bip32': 2.4.0
       '@scure/bip39': 2.4.0
 
-  '@midnight-ntwrk/wallet-sdk-indexer-client@1.2.2(ws@8.22.0)':
+  '@midnight-ntwrk/wallet-sdk-indexer-client@1.2.2(ws@8.23.0)':
     dependencies:
       '@graphql-typed-document-node/core': 3.2.0(graphql@16.14.2)
       '@midnight-ntwrk/wallet-sdk-utilities': 1.2.1
       effect: 3.22.2
       graphql: 16.14.2
       graphql-http: 1.23.1(graphql@16.14.2)
-      graphql-ws: 6.3.0(graphql@16.14.2)(ws@8.22.0)
+      graphql-ws: 6.3.0(graphql@16.14.2)(ws@8.23.0)
     transitivePeerDependencies:
       - '@fastify/websocket'
       - crossws
       - ws
 
-  '@midnight-ntwrk/wallet-sdk-indexer-client@1.2.3(ws@8.22.0)':
+  '@midnight-ntwrk/wallet-sdk-indexer-client@1.2.3(ws@8.23.0)':
     dependencies:
       '@graphql-typed-document-node/core': 3.2.0(graphql@16.14.2)
       '@midnight-ntwrk/wallet-sdk-utilities': 1.2.1
       effect: 3.22.2
       graphql: 16.14.2
       graphql-http: 1.23.1(graphql@16.14.2)
-      graphql-ws: 6.3.0(graphql@16.14.2)(ws@8.22.0)
+      graphql-ws: 6.3.0(graphql@16.14.2)(ws@8.23.0)
     transitivePeerDependencies:
       - '@fastify/websocket'
       - crossws
@@ -7845,7 +7836,7 @@ snapshots:
 
   '@midnight-ntwrk/wallet-sdk-prover-client@1.2.2':
     dependencies:
-      '@effect/platform': 0.96.3(effect@3.22.2)
+      '@effect/platform': 0.97.1(effect@3.22.2)
       '@midnight-ntwrk/ledger-v8': 8.1.2
       '@midnight-ntwrk/wallet-sdk-utilities': 1.2.1
       '@midnight-ntwrk/zkir-v2': 2.1.0
@@ -7854,7 +7845,7 @@ snapshots:
 
   '@midnight-ntwrk/wallet-sdk-prover-client@1.2.3':
     dependencies:
-      '@effect/platform': 0.96.3(effect@3.22.2)
+      '@effect/platform': 0.97.1(effect@3.22.2)
       '@midnight-ntwrk/ledger-v8': 8.1.2
       '@midnight-ntwrk/wallet-sdk-utilities': 1.2.1
       '@midnight-ntwrk/zkir-v2': 2.1.1
@@ -7875,13 +7866,13 @@ snapshots:
       effect: 3.22.2
       rxjs: 7.8.2
 
-  '@midnight-ntwrk/wallet-sdk-shielded@3.0.1(ws@8.22.0)':
+  '@midnight-ntwrk/wallet-sdk-shielded@3.0.1(ws@8.23.0)':
     dependencies:
       '@midnight-ntwrk/ledger-v8': 8.1.2
       '@midnight-ntwrk/wallet-sdk-abstractions': 2.1.0
       '@midnight-ntwrk/wallet-sdk-address-format': 3.1.2
-      '@midnight-ntwrk/wallet-sdk-capabilities': 3.3.1(ws@8.22.0)
-      '@midnight-ntwrk/wallet-sdk-indexer-client': 1.2.2(ws@8.22.0)
+      '@midnight-ntwrk/wallet-sdk-capabilities': 3.3.1(ws@8.23.0)
+      '@midnight-ntwrk/wallet-sdk-indexer-client': 1.2.2(ws@8.23.0)
       '@midnight-ntwrk/wallet-sdk-runtime': 1.0.4
       '@midnight-ntwrk/wallet-sdk-utilities': 1.2.1
       effect: 3.22.2
@@ -7894,13 +7885,13 @@ snapshots:
       - utf-8-validate
       - ws
 
-  '@midnight-ntwrk/wallet-sdk-shielded@3.0.2(ws@8.22.0)':
+  '@midnight-ntwrk/wallet-sdk-shielded@3.0.2(ws@8.23.0)':
     dependencies:
       '@midnight-ntwrk/ledger-v8': 8.1.2
       '@midnight-ntwrk/wallet-sdk-abstractions': 2.1.0
       '@midnight-ntwrk/wallet-sdk-address-format': 3.1.2
-      '@midnight-ntwrk/wallet-sdk-capabilities': 3.3.1(ws@8.22.0)
-      '@midnight-ntwrk/wallet-sdk-indexer-client': 1.2.3(ws@8.22.0)
+      '@midnight-ntwrk/wallet-sdk-capabilities': 3.3.1(ws@8.23.0)
+      '@midnight-ntwrk/wallet-sdk-indexer-client': 1.2.3(ws@8.23.0)
       '@midnight-ntwrk/wallet-sdk-runtime': 1.0.5
       '@midnight-ntwrk/wallet-sdk-utilities': 1.2.1
       effect: 3.22.2
@@ -7913,13 +7904,13 @@ snapshots:
       - utf-8-validate
       - ws
 
-  '@midnight-ntwrk/wallet-sdk-unshielded-wallet@3.1.0(ws@8.22.0)':
+  '@midnight-ntwrk/wallet-sdk-unshielded-wallet@3.1.0(ws@8.23.0)':
     dependencies:
       '@midnight-ntwrk/ledger-v8': 8.1.2
       '@midnight-ntwrk/wallet-sdk-abstractions': 2.1.0
       '@midnight-ntwrk/wallet-sdk-address-format': 3.1.2
-      '@midnight-ntwrk/wallet-sdk-capabilities': 3.3.1(ws@8.22.0)
-      '@midnight-ntwrk/wallet-sdk-indexer-client': 1.2.3(ws@8.22.0)
+      '@midnight-ntwrk/wallet-sdk-capabilities': 3.3.1(ws@8.23.0)
+      '@midnight-ntwrk/wallet-sdk-indexer-client': 1.2.3(ws@8.23.0)
       '@midnight-ntwrk/wallet-sdk-runtime': 1.0.5
       '@midnight-ntwrk/wallet-sdk-utilities': 1.2.1
       effect: 3.22.2
@@ -7937,20 +7928,20 @@ snapshots:
       effect: 3.22.2
       rxjs: 7.8.2
 
-  '@midnight-ntwrk/wallet-sdk@1.1.0(ws@8.22.0)':
+  '@midnight-ntwrk/wallet-sdk@1.1.0(ws@8.23.0)':
     dependencies:
       '@midnight-ntwrk/wallet-sdk-abstractions': 2.1.0
       '@midnight-ntwrk/wallet-sdk-address-format': 3.1.2
-      '@midnight-ntwrk/wallet-sdk-capabilities': 3.3.1(ws@8.22.0)
-      '@midnight-ntwrk/wallet-sdk-dust-wallet': 4.1.0(ws@8.22.0)
-      '@midnight-ntwrk/wallet-sdk-facade': 4.0.1(ws@8.22.0)
+      '@midnight-ntwrk/wallet-sdk-capabilities': 3.3.1(ws@8.23.0)
+      '@midnight-ntwrk/wallet-sdk-dust-wallet': 4.1.0(ws@8.23.0)
+      '@midnight-ntwrk/wallet-sdk-facade': 4.0.1(ws@8.23.0)
       '@midnight-ntwrk/wallet-sdk-hd': 3.0.2
-      '@midnight-ntwrk/wallet-sdk-indexer-client': 1.2.2(ws@8.22.0)
+      '@midnight-ntwrk/wallet-sdk-indexer-client': 1.2.2(ws@8.23.0)
       '@midnight-ntwrk/wallet-sdk-node-client': 1.1.2
       '@midnight-ntwrk/wallet-sdk-prover-client': 1.2.2
       '@midnight-ntwrk/wallet-sdk-runtime': 1.0.4
-      '@midnight-ntwrk/wallet-sdk-shielded': 3.0.1(ws@8.22.0)
-      '@midnight-ntwrk/wallet-sdk-unshielded-wallet': 3.1.0(ws@8.22.0)
+      '@midnight-ntwrk/wallet-sdk-shielded': 3.0.1(ws@8.23.0)
+      '@midnight-ntwrk/wallet-sdk-unshielded-wallet': 3.1.0(ws@8.23.0)
       '@midnight-ntwrk/wallet-sdk-utilities': 1.2.1
     transitivePeerDependencies:
       - '@fastify/websocket'
@@ -7960,20 +7951,20 @@ snapshots:
       - utf-8-validate
       - ws
 
-  '@midnight-ntwrk/wallet-sdk@1.2.0(@midnight-ntwrk/ledger-v8@8.1.2)(ws@8.22.0)':
+  '@midnight-ntwrk/wallet-sdk@1.2.0(@midnight-ntwrk/ledger-v8@8.1.2)(ws@8.23.0)':
     dependencies:
       '@midnight-ntwrk/wallet-sdk-abstractions': 2.1.0
       '@midnight-ntwrk/wallet-sdk-address-format': 3.1.2
-      '@midnight-ntwrk/wallet-sdk-capabilities': 3.3.1(ws@8.22.0)
-      '@midnight-ntwrk/wallet-sdk-dust-wallet': 4.2.0(ws@8.22.0)
-      '@midnight-ntwrk/wallet-sdk-facade': 4.1.0(ws@8.22.0)
+      '@midnight-ntwrk/wallet-sdk-capabilities': 3.3.1(ws@8.23.0)
+      '@midnight-ntwrk/wallet-sdk-dust-wallet': 4.2.0(ws@8.23.0)
+      '@midnight-ntwrk/wallet-sdk-facade': 4.1.0(ws@8.23.0)
       '@midnight-ntwrk/wallet-sdk-hd': 3.0.3
-      '@midnight-ntwrk/wallet-sdk-indexer-client': 1.2.3(ws@8.22.0)
+      '@midnight-ntwrk/wallet-sdk-indexer-client': 1.2.3(ws@8.23.0)
       '@midnight-ntwrk/wallet-sdk-node-client': 1.1.3(@midnight-ntwrk/ledger-v8@8.1.2)(@midnight-ntwrk/wallet-sdk-prover-client@1.2.3)
       '@midnight-ntwrk/wallet-sdk-prover-client': 1.2.3
       '@midnight-ntwrk/wallet-sdk-runtime': 1.0.5
-      '@midnight-ntwrk/wallet-sdk-shielded': 3.0.2(ws@8.22.0)
-      '@midnight-ntwrk/wallet-sdk-unshielded-wallet': 3.1.0(ws@8.22.0)
+      '@midnight-ntwrk/wallet-sdk-shielded': 3.0.2(ws@8.23.0)
+      '@midnight-ntwrk/wallet-sdk-unshielded-wallet': 3.1.0(ws@8.23.0)
       '@midnight-ntwrk/wallet-sdk-utilities': 1.2.1
     transitivePeerDependencies:
       - '@fastify/websocket'
@@ -8021,34 +8012,34 @@ snapshots:
       '@tybys/wasm-util': 0.10.4
     optional: true
 
-  '@next/env@15.5.28': {}
+  '@next/env@15.5.29': {}
 
-  '@next/eslint-plugin-next@15.5.28':
+  '@next/eslint-plugin-next@15.5.29':
     dependencies:
       fast-glob: 3.3.1
 
-  '@next/swc-darwin-arm64@15.5.28':
+  '@next/swc-darwin-arm64@15.5.29':
     optional: true
 
-  '@next/swc-darwin-x64@15.5.28':
+  '@next/swc-darwin-x64@15.5.29':
     optional: true
 
-  '@next/swc-linux-arm64-gnu@15.5.28':
+  '@next/swc-linux-arm64-gnu@15.5.29':
     optional: true
 
-  '@next/swc-linux-arm64-musl@15.5.28':
+  '@next/swc-linux-arm64-musl@15.5.29':
     optional: true
 
-  '@next/swc-linux-x64-gnu@15.5.28':
+  '@next/swc-linux-x64-gnu@15.5.29':
     optional: true
 
-  '@next/swc-linux-x64-musl@15.5.28':
+  '@next/swc-linux-x64-musl@15.5.29':
     optional: true
 
-  '@next/swc-win32-arm64-msvc@15.5.28':
+  '@next/swc-win32-arm64-msvc@15.5.29':
     optional: true
 
-  '@next/swc-win32-x64-msvc@15.5.28':
+  '@next/swc-win32-x64-msvc@15.5.29':
     optional: true
 
   '@noble/ciphers@2.2.0': {}
@@ -8443,7 +8434,7 @@ snapshots:
     dependencies:
       '@polkadot/x-global': 14.0.3
       tslib: 2.8.1
-      ws: 8.22.0
+      ws: 8.23.0
     transitivePeerDependencies:
       - bufferutil
       - utf-8-validate
@@ -10117,7 +10108,7 @@ snapshots:
     transitivePeerDependencies:
       - encoding
 
-  cross-spawn@7.0.6:
+  cross-spawn@7.1.2:
     dependencies:
       path-key: 3.1.1
       shebang-command: 2.0.0
@@ -10474,9 +10465,9 @@ snapshots:
 
   escape-string-regexp@4.0.0: {}
 
-  eslint-config-next@15.5.28(eslint@8.57.1)(typescript@5.9.3):
+  eslint-config-next@15.5.29(eslint@8.57.1)(typescript@5.9.3):
     dependencies:
-      '@next/eslint-plugin-next': 15.5.28
+      '@next/eslint-plugin-next': 15.5.29
       '@rushstack/eslint-patch': 1.16.1
       '@typescript-eslint/eslint-plugin': 6.21.0(@typescript-eslint/parser@6.21.0(eslint@8.57.1)(typescript@5.9.3))(eslint@8.57.1)(typescript@5.9.3)
       '@typescript-eslint/parser': 6.21.0(eslint@8.57.1)(typescript@5.9.3)
@@ -10621,7 +10612,7 @@ snapshots:
       '@ungap/structured-clone': 1.4.0
       ajv: 6.15.0
       chalk: 4.1.2
-      cross-spawn: 7.0.6
+      cross-spawn: 7.1.2
       debug: 4.4.3(supports-color@10.2.2)
       doctrine: 3.0.0
       escape-string-regexp: 4.0.0
@@ -10782,7 +10773,7 @@ snapshots:
 
   faye-websocket@0.11.4:
     dependencies:
-      websocket-driver: 0.7.5
+      websocket-driver: 0.8.3
 
   fdir@6.5.0(picomatch@4.0.7):
     optionalDependencies:
@@ -10873,7 +10864,7 @@ snapshots:
 
   foreground-child@3.3.1:
     dependencies:
-      cross-spawn: 7.0.6
+      cross-spawn: 7.1.2
       signal-exit: 4.1.0
 
   form-data@4.0.6:
@@ -11102,11 +11093,11 @@ snapshots:
       graphql: 16.14.2
       tslib: 2.8.1
 
-  graphql-ws@6.3.0(graphql@16.14.2)(ws@8.22.0):
+  graphql-ws@6.3.0(graphql@16.14.2)(ws@8.23.0):
     dependencies:
       graphql: 16.14.2
     optionalDependencies:
-      ws: 8.22.0
+      ws: 8.23.0
 
   graphql@16.14.2: {}
 
@@ -11358,9 +11349,9 @@ snapshots:
 
   isexe@2.0.0: {}
 
-  isomorphic-ws@5.0.0(ws@8.22.0):
+  isomorphic-ws@5.0.0(ws@8.23.0):
     dependencies:
-      ws: 8.22.0
+      ws: 8.23.0
 
   istanbul-lib-coverage@3.2.2: {}
 
@@ -11445,7 +11436,7 @@ snapshots:
       whatwg-encoding: 3.1.1
       whatwg-mimetype: 4.0.0
       whatwg-url: 14.2.0
-      ws: 8.22.0
+      ws: 8.23.0
       xml-name-validator: 5.0.0
     transitivePeerDependencies:
       - bufferutil
@@ -11759,13 +11750,13 @@ snapshots:
 
   negotiator@0.6.3: {}
 
-  next-auth@4.24.15(next@15.5.28(@opentelemetry/api@1.9.1)(@playwright/test@1.56.1)(@types/node@20.19.43)(@types/react-dom@18.3.7(@types/react@18.3.31))(@types/react@18.3.31)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react-dom@18.3.1(react@18.3.1))(react@18.3.1):
+  next-auth@4.24.15(next@15.5.29(@opentelemetry/api@1.9.1)(@playwright/test@1.56.1)(@types/node@20.19.43)(@types/react-dom@18.3.7(@types/react@18.3.31))(@types/react@18.3.31)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react-dom@18.3.1(react@18.3.1))(react@18.3.1):
     dependencies:
       '@babel/runtime': 7.29.10
       '@panva/hkdf': 1.2.1
       cookie: 0.7.2
       jose: 4.15.9
-      next: 15.5.28(@opentelemetry/api@1.9.1)(@playwright/test@1.56.1)(@types/node@20.19.43)(@types/react-dom@18.3.7(@types/react@18.3.31))(@types/react@18.3.31)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      next: 15.5.29(@opentelemetry/api@1.9.1)(@playwright/test@1.56.1)(@types/node@20.19.43)(@types/react-dom@18.3.7(@types/react@18.3.31))(@types/react@18.3.31)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       oauth: 0.9.15
       openid-client: 5.7.1
       preact: 10.29.8(preact-render-to-string@5.2.6)
@@ -11774,9 +11765,9 @@ snapshots:
       react-dom: 18.3.1(react@18.3.1)
       uuid: 11.1.1
 
-  next@15.5.28(@opentelemetry/api@1.9.1)(@playwright/test@1.56.1)(@types/node@20.19.43)(@types/react-dom@18.3.7(@types/react@18.3.31))(@types/react@18.3.31)(react-dom@18.3.1(react@18.3.1))(react@18.3.1):
+  next@15.5.29(@opentelemetry/api@1.9.1)(@playwright/test@1.56.1)(@types/node@20.19.43)(@types/react-dom@18.3.7(@types/react@18.3.31))(@types/react@18.3.31)(react-dom@18.3.1(react@18.3.1))(react@18.3.1):
     dependencies:
-      '@next/env': 15.5.28
+      '@next/env': 15.5.29
       '@swc/helpers': 0.5.15
       caniuse-lite: 1.0.30001815
       postcss: 8.5.23
@@ -11784,14 +11775,14 @@ snapshots:
       react-dom: 18.3.1(react@18.3.1)
       styled-jsx: 5.1.6(react@18.3.1)
     optionalDependencies:
-      '@next/swc-darwin-arm64': 15.5.28
-      '@next/swc-darwin-x64': 15.5.28
-      '@next/swc-linux-arm64-gnu': 15.5.28
-      '@next/swc-linux-arm64-musl': 15.5.28
-      '@next/swc-linux-x64-gnu': 15.5.28
-      '@next/swc-linux-x64-musl': 15.5.28
-      '@next/swc-win32-arm64-msvc': 15.5.28
-      '@next/swc-win32-x64-msvc': 15.5.28
+      '@next/swc-darwin-arm64': 15.5.29
+      '@next/swc-darwin-x64': 15.5.29
+      '@next/swc-linux-arm64-gnu': 15.5.29
+      '@next/swc-linux-arm64-musl': 15.5.29
+      '@next/swc-linux-x64-gnu': 15.5.29
+      '@next/swc-linux-x64-musl': 15.5.29
+      '@next/swc-win32-arm64-msvc': 15.5.29
+      '@next/swc-win32-x64-msvc': 15.5.29
       '@opentelemetry/api': 1.9.1
       '@playwright/test': 1.56.1
       '@types/react': 18.3.31
@@ -11802,9 +11793,9 @@ snapshots:
       - '@types/node'
       - babel-plugin-macros
 
-  next@15.5.28(@opentelemetry/api@1.9.1)(@playwright/test@1.56.1)(@types/node@20.19.43)(@types/react-dom@19.1.9(@types/react@19.1.16))(@types/react@19.1.16)(react-dom@19.1.1(react@19.1.1))(react@19.1.1):
+  next@15.5.29(@opentelemetry/api@1.9.1)(@playwright/test@1.56.1)(@types/node@20.19.43)(@types/react-dom@19.1.9(@types/react@19.1.16))(@types/react@19.1.16)(react-dom@19.1.1(react@19.1.1))(react@19.1.1):
     dependencies:
-      '@next/env': 15.5.28
+      '@next/env': 15.5.29
       '@swc/helpers': 0.5.15
       caniuse-lite: 1.0.30001815
       postcss: 8.5.23
@@ -11812,14 +11803,14 @@ snapshots:
       react-dom: 19.1.1(react@19.1.1)
       styled-jsx: 5.1.6(react@19.1.1)
     optionalDependencies:
-      '@next/swc-darwin-arm64': 15.5.28
-      '@next/swc-darwin-x64': 15.5.28
-      '@next/swc-linux-arm64-gnu': 15.5.28
-      '@next/swc-linux-arm64-musl': 15.5.28
-      '@next/swc-linux-x64-gnu': 15.5.28
-      '@next/swc-linux-x64-musl': 15.5.28
-      '@next/swc-win32-arm64-msvc': 15.5.28
-      '@next/swc-win32-x64-msvc': 15.5.28
+      '@next/swc-darwin-arm64': 15.5.29
+      '@next/swc-darwin-x64': 15.5.29
+      '@next/swc-linux-arm64-gnu': 15.5.29
+      '@next/swc-linux-arm64-musl': 15.5.29
+      '@next/swc-linux-x64-gnu': 15.5.29
+      '@next/swc-linux-x64-musl': 15.5.29
+      '@next/swc-win32-arm64-msvc': 15.5.29
+      '@next/swc-win32-x64-msvc': 15.5.29
       '@opentelemetry/api': 1.9.1
       '@playwright/test': 1.56.1
       '@types/react': 19.1.16
@@ -12703,7 +12694,7 @@ snapshots:
 
   smoldot@2.0.26:
     dependencies:
-      ws: 8.22.0
+      ws: 8.23.0
     transitivePeerDependencies:
       - bufferutil
       - utf-8-validate
@@ -13485,13 +13476,13 @@ snapshots:
 
   webidl-conversions@7.0.0: {}
 
-  websocket-driver@0.7.5:
+  websocket-driver@0.8.3:
     dependencies:
       http-parser-js: 0.5.10
       safe-buffer: 5.2.1
-      websocket-extensions: 0.1.4
+      websocket-extensions: 0.3.0
 
-  websocket-extensions@0.1.4: {}
+  websocket-extensions@0.3.0: {}
 
   whatwg-encoding@3.1.1:
     dependencies:
@@ -13575,7 +13566,7 @@ snapshots:
 
   wrappy@1.0.2: {}
 
-  ws@8.22.0: {}
+  ws@8.23.0: {}
 
   xml-name-validator@5.0.0: {}
 
