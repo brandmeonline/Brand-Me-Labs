@@ -12,7 +12,7 @@ row below. Last refresh: **2026-11-02** (close of the 2026-11 repository cleanup
 | `main` at refresh | `652b77a4363faae3e75cb95c841564475c68d412` (2026-11-02, the merge of PR #84; this refresh lands on top of it). Preserved as the ref `baseline/2026-11-02-cleanup`, a branch until the owner converts it to a tag (hand-off below) |
 | Audited revision | `ed19dc151d103b108cf972e6d37971c55d5dcf60`; two independent audits in `docs/audits/2026-11-01/` |
 | Deployed revision | none; nothing has been deployed (`docs/build/deploy/gke-verification-packet.md`) |
-| Toolchain | `docs/build/compatibility-lock.md` (Node 24.21.0, pnpm 10.34.6, Python 3.11, Spanner emulator 1.5.45 in every workflow since #82, Next 15.5.28 per D-009) |
+| Toolchain | `docs/build/compatibility-lock.md` (Node 24.21.0, pnpm 10.34.6, Python 3.11, Spanner emulator 1.5.45 in every workflow since #82, Next 15.5.29 per D-009) |
 | Migrations on `main` | V001–V017 contiguous (`brandme-data/spanner/migrations/`; registry `tests/foundation/test_migrations.py` `RESERVED`); next free number **V018** |
 | Gates on every PR | `.github/workflows/ci-cd.yml`: Foundation check (`pnpm check` + `pnpm smoke`), Test Core (all of `tests/` with emulators), gateway, chain, frontend, security scan, five image builds with packaged-runtime smoke; path-filtered: `consumer-ui.yml` (shell, live-domains at the same SHA), `spatial-validation.yml`, `chain-tests.yml`, `module-regression.yml`, `workspace-guard.yml`, `deploy-validate.yml` |
 | Rules | `CONTRIBUTING.md`; `.github/PULL_REQUEST_TEMPLATE.md`; protection rulesets specified in `docs/build/security/branch-protection.md` (owner-applied; nothing is active until applied) |

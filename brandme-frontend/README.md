@@ -2,7 +2,7 @@
 
 **Copyright (c) Brand.Me, Inc. All rights reserved.**
 
-Next.js 15.5.28 consumer app (port **3000**; the spec targets 16.3, see `docs/build/deviations.md` D-009).
+Next.js 15.5.29 consumer app (port **3000**; the spec targets 16.3, see `docs/build/deviations.md` D-009).
 Status per `CLAUDE.md`: **PARTIAL**: the consumer shell and guest journeys shipped with PR #56; the wardrobe is
 still guest-local and there is no browser OIDC sign-in (audit work packages WP-04 and WP-08).
 

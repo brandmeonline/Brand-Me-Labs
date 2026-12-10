@@ -54,6 +54,17 @@ overrides:
   # glob/minimatch from the path without a major bump. Scoped to gcp-metadata@8 so gcp-metadata 9 keeps
   # its own gaxios 7.3.x. Validated by the brandme-chain test suite.
   "gcp-metadata@8>gaxios": "7.1.4"
+  # GHSA-chp3-j5qr-2vfr (moderate, makeCookie attribute injection) fixed in @effect/platform 0.97.1; reached
+  # via brandme-chain > @midnight-ntwrk/compact-js (0.95.0) and wallet-sdk-prover-client (0.96.3). 0.97.1 keeps
+  # the effect ^3.22 peer the workspace already resolves. Validated by the brandme-chain test suite; the live
+  # Midnight proving paths (test:midnight:*) were not run.
+  "@effect/platform": "0.97.1"
+  # GHSA-ghv9-86vm-4v8m (critical, Windows command injection) fixed in cross-spawn 7.1.0; dev-only, reached
+  # via eslint, vitest tooling and brandme-chain > @midnight-ntwrk/testkit-js > testcontainers.
+  "cross-spawn@7": "7.1.2"
+  # GHSA-v36f-rjg3-3v46 (critical, message corruption and DoS) fixed in websocket-driver 0.8.0; dev-only,
+  # reached via @brandme/firestore-rules > firebase > @firebase/database > faye-websocket (range >=0.5.1).
+  "websocket-driver@0.7": "0.8.3"
 
 # Inherited consumer/spatial React peer metadata; workspace settings have one authority.
 packageExtensions:
@@ -84,7 +95,7 @@ packageExtensions:
     peerDependenciesMeta:
       '@types/react':
         optional: true
-  'next@15.5.28':
+  'next@15.5.29':
     peerDependencies:
       '@types/react': '^18.0.0 || ^19.0.0'
       '@types/react-dom': '^18.0.0 || ^19.0.0'

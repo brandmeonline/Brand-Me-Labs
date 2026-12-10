@@ -56,6 +56,8 @@ try{
         for(const theme of ['light','dark']){
           await page.emulateMedia({colorScheme:theme})
           await page.waitForFunction(theme=>document.documentElement.dataset.bmTheme===theme,theme)
+          // The route fades in (bm-appear, opacity 0 to 1); contrast measured mid-fade fails on text that passes at rest.
+          await page.evaluate(()=>Promise.all(document.getAnimations().filter(a=>a.effect?.getComputedTiming().endTime!==Infinity).map(a=>a.finished.catch(()=>{}))))
           const a=await new AxeBuilder({page}).withTags(['wcag2a','wcag2aa','wcag21aa']).analyze()
           assert.deepEqual(a.violations.map(v=>({id:v.id,targets:v.nodes.map(n=>n.target)})),[],`${name}/${width}/${theme}`)
           assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),`${name}: horizontal overflow`)

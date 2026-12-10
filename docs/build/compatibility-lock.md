@@ -21,7 +21,7 @@ Lockfiles: `pnpm-lock.yaml` (lockfile v9, pnpm 10.34.6, the whole workspace incl
 
 | Component | Pin | Status / note |
 |---|---|---|
-| Next.js (frontend and console) | **15.5.28** (Maintenance LTS security release) | Installed together on 2026-10-23; retains the existing React 18.3.1 compatibility range. Both production builds are required by CI |
+| Next.js (frontend and console) | **15.5.29** (Maintenance LTS security release) | Installed together on 2026-10-23 as 15.5.28; patch bump 2026-12-10 for GHSA-7qx7-33qx-rqx2, -f3mh-rxg3-f5g2, -pc58-hwjq-p385; retains the existing React 18.3.1 compatibility range. Both production builds are required by CI |
 | Vitest / coverage / UI | **3.2.7** | Chain and gateway use matching test packages; critical UI-server advisory patched |
 | Tinypool | **2.1.2** | Workspace override for worker-options pollution fixes; validated by chain/gateway/Spanner suites |
 | PostCSS / minimatch v9 | **8.5.23 / 9.0.7** | Scoped overrides for source-map disclosure and pattern backtracking advisories |

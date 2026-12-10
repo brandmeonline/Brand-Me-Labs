@@ -67,8 +67,8 @@ Other lanes propose deviations in their own status files. The parent records acc
 ## D-009 Next.js 15.5 interim instead of the spec's 16.3 target
 
 - **Requirement:** ch.03 §1 (`docs/design/brandme/03-architecture-data-api.md:8`) targets Next 16.3.
-- **Reason:** the pinned toolchain tuple (`docs/build/compatibility-lock.md:24`) records Next 15.5.28; the upgrade belongs to the consumer-ui lane and is not scheduled.
-- **Replacement:** 15.5.28 for every app until the owning lane upgrades the tuple in one change.
+- **Reason:** the pinned toolchain tuple (`docs/build/compatibility-lock.md:24`) records Next 15.5.x (15.5.29 since 2026-12-10); the upgrade belongs to the consumer-ui lane and is not scheduled.
+- **Replacement:** the pinned 15.5.x for every app until the owning lane upgrades the tuple in one change.
 - **Impact:** none observed on shipped journeys; features that depend on 16.x APIs are not claimed.
 - **Evidence:** `docs/build/compatibility-lock.md`; `docs/build/status/opus-foundation.md:219` (where the interim was proposed).
 - **Approval:** recorded 2026-11-02 during the documentation consolidation; the founder rejects it by scheduling the upgrade.
