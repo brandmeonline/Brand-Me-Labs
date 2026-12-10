@@ -7,7 +7,7 @@ Audited revision: `02a837c` (`main`, 2026-11-02). Last verified: 2026-12-09. Not
 | # | Node | Status | Owner | Top blocker | Verified |
 |---|---|---|---|---|---|
 | 1 | [design](nodes/design.md) | AT-RISK | consumer-ui lane | `/scan` and `/governance` show hardcoded demo passports as real; closet never calls the wardrobe service | 2026-12-09 |
-| 2 | [product](nodes/product.md) | GAP | UNASSIGNED | No MVP cut, non-goals, activation event or analytics | 2026-12-09 |
+| 2 | [product](nodes/product.md) | GAP | UNASSIGNED | No capability profile yet (R-005), activation event or analytics | 2026-12-09 |
 | 3 | [service-design](nodes/service-design.md) | BLOCKED | UNASSIGNED | No browser sign-in in strict modes; no support, email or push path | 2026-12-09 |
 | 4 | [solution](nodes/solution.md) | AT-RISK | foundation lane | Commerce, providers, assistant, jobs and ingress have no deployed entrypoint; brain fabricates `stub_` hashes on failure | 2026-12-09 |
 | 5 | [engineering](nodes/engineering.md) | AT-RISK | foundation lane | Gates green (pytest 2233 passed, 17 xfailed) but verify code no member can reach; root `pnpm lint` and the cube test fail outside CI | 2026-12-09 |
@@ -30,8 +30,6 @@ Audited revision: `02a837c` (`main`, 2026-11-02). Last verified: 2026-12-09. Not
 5. **Design vs service design.** In production mode closet, style, add and try-on are replaced by a "not ready" notice (`brandme-frontend/features/closet/SpatialModeGate.tsx:13-25`), so the wardrobe the product is named for does not exist for a real member.
 6. **CLAUDE.md drift.** Three rows are stale at `02a837c`; listed in `nodes/engineering.md`.
 
-## Launch order (what unblocks what)
+## Sequence
 
-1. Owner: apply rulesets, confirm GCP project, decide the MVP cut (nodes 11, 10, 2).
-2. Sign-in, erasure, backup/restore drill (nodes 3, 6, 9). Nothing with real members ships before these.
-3. Terms, privacy notice, points funding and ledger mapping (nodes 8, 13, 14) before rewards or commerce are mounted.
+`plan.md`: ten stages, the capability profiles that make the MVP extractable, and what each stage needs from the owner.
